@@ -471,3 +471,32 @@ footer p {
         transition: none !important;
     }
 }
+/* Hobbies Page Grid */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.hobby-grid .skill-card:last-child {
+    width: auto;
+    grid-column: auto;
+    justify-self: stretch;
+}
+
+@media (max-width: 768px) {
+    .hobby-grid {
+        grid-template-columns: repeat(2, 1fr);
+        width: 90%;
+    }
+}
+
+@media (max-width: 500px) {
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+}
